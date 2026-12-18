@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tool drawer",
+    "description": "List DSH tools by plugin and hide the ones you do not need. Existing sessions apply the selection after their next successful compaction, new sessions adopt it immediately, and Apply now switches open sessions at once."
+  }
+}

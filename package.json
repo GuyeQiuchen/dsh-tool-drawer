@@ -1,0 +1,46 @@
+{
+  "name": "dsh-tool-drawer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Hide rarely used DSH tools per plugin from a sidebar drawer, applying changes at the next compaction boundary or immediately when needed.",
+  "homepage": "https://github.com/GuyeQiuchen/dsh-tool-drawer#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GuyeQiuchen/dsh-tool-drawer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GuyeQiuchen/dsh-tool-drawer/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "lib",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "engines": {
+    "node": ">=20.11",
+    "dsh": "*"
+  },
+  "license": "MIT"
+}
